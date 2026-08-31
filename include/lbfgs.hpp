@@ -1,7 +1,7 @@
 #ifndef LBFGS_HPP
 #define LBFGS_HPP
 
-#include <Eigen/Eigen>
+#include <Eigen/Core>
 #include <cmath>
 #include <algorithm>
 
